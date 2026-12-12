@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/Profile.banner.png" width="100%">
-</p>
 👨‍💻 Hi, I'm Aaquib Shaikh!
 
 Aspiring Software Engineer | FY BCA Student
@@ -16,9 +13,6 @@ Aspiring Software Engineer | FY BCA Student
 - 🎯 Working towards becoming a skilled Software Engineer
 
 ---
-<p align="center">
-  <img src="assets/Profile-picture.jpg" width="180">
-</p>
 
 🛠️ My Current Skills
 
