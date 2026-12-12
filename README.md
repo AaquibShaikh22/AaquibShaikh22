@@ -64,11 +64,27 @@ CODE • BUILD • INNOVATE
 
 ---
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 
-- 💼 LinkedIn: "My LinkedIn Profile" (https://linkedin.com/aaquibshaikh22)
-- 📧 Email: "aaquibshaikh2780@gmail.com" (mailto:aaquibshaikh2780@gmail.com)
-- 🐙 GitHub: "AaquibShaikh22" (https://github.com/AaquibShaikh22)
+<p align="center">
+
+  <a href="https://github.com/AaquibShaikh22">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <a href="mailto:aaquibshaikh2780@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/aaquibshaikh22/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+</p>
+
+<p align="center">
+  <b>💻 Let's Connect, Collaborate & Build Something Amazing!</b>
+</p>
 
 ---
 
