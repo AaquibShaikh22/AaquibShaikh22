@@ -16,6 +16,9 @@ Aspiring Software Engineer | FY BCA Student
 - 🎯 Working towards becoming a skilled Software Engineer
 
 ---
+<p align="center">
+  <img src="assets/Profile-picture.jpg" width="180">
+</p>
 
 🛠️ My Current Skills
 
