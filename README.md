@@ -1,7 +1,7 @@
 👨‍💻 Hi, I'm Aaquib Shaikh!
 
 Aspiring Software Engineer | FY BCA Student
-
+ 
 <p align="center">
   <i>Dream Big. Code Bigger. Build the Future.</i>
 </p>I'm a passionate learner exploring programming and technology. I enjoy solving problems, experimenting with code, and building projects that turn ideas into reality.
