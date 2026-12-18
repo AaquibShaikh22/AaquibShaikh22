@@ -63,6 +63,12 @@ Project| Description| Status
 CODE • BUILD • INNOVATE
 
 ---
+## 🏅 Certifications & Badges
+
+[![Credly](https://img.shields.io/badge/Credly-Verified%20Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/aaquibshaikh22)
+
+View my verified digital credentials on [Credly](https://www.credly.com/users/aaquibshaikh22).
+
 
 ## 🤝 Connect With Me
 
