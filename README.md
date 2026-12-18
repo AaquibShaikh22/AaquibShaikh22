@@ -78,19 +78,46 @@ View my verified digital credentials on [Credly](https://www.credly.com/users/aa
 ## 🤝 Connect With Me
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6B00&center=true&vCenter=true&width=600&lines=Let's+build+something+amazing+together!;Open+to+internships+%26+hackathons;Ping+me+for+collaborations+%F0%9F%9A%80" />
+</p>
+
+```javascript
+const developer = {
+  role: "Aspiring Software Engineer",
+  education: "BCA (First Year)",
+  currentlyPracticing: ["C", "JavaScript", "Web Development"],
+  openTo: ["Internships", "Hackathons", "Collaborations"],
+
+  contact: {
+    github: "https://github.com/AaquibShaikh22",
+    linkedin: "https://www.linkedin.com/in/aaquibshaikh22/",
+    email: "aaquibshaikh2780@gmail.com",
+    portfolio: "PORTFOLIO_LINK",
+    resume: "RESUME_LINK",
+    credly: "https://www.credly.com/users/aaquibshaikh22",
+  },
+
+  reply: () => "Usually within 24 hours 🚀",
+};
+```
+
+<p align="center">
   <a href="https://github.com/AaquibShaikh22">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:aaquibshaikh2780@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/aaquibshaikh22/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="mailto:aaquibshaikh2780@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="PORTFOLIO_LINK">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.credly.com/users/aaquibshaikh22">
+    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" />
+  </a>
 </p>
-
-
-
 
 <p align="center">
   <b>💻 Let's Connect, Collaborate & Build Something Amazing!</b><br>
