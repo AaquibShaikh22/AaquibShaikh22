@@ -100,7 +100,6 @@ View my verified digital credentials on [Credly](https://www.credly.com/users/aa
   </a>
 </p>
 
-| 🌐 Portfolio | My personal portfolio website | [View](https://claude.ai/artifact/K7Gsa7x81wwnFaKPAgx96b) |
 
 
 <p align="center">
