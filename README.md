@@ -27,15 +27,15 @@ I'm a passionate learner exploring programming and technology. I enjoy solving p
 </p>
 
 ---
-
 ## 🚀 Projects
 
 | Project | Description | Link |
 |---|---|---|
-| ☕ Bean & Bloom | Coffee shop website with menu, booking and contact pages | [View](LINK) |
-| 🛡️ Human Firewall | Interactive cybersecurity awareness game | [View](LINK) |
-| 🌉 PathBridge AI | AI-powered student opportunity and guidance platform | [View](LINK) |
-| 🌐 Portfolio | My personal portfolio website | [View](LINK) |
+| ☕ Bean & Bloom | Coffee shop website with menu, booking and contact pages (HTML, CSS) | [View](https://github.com/AaquibShaikh22/Cafe-Website) |
+| 🛡️ Human Firewall | Interactive cybersecurity awareness game (JavaScript) | [View](https://github.com/AaquibShaikh22/Human-Firewall) |
+| 🌉 PathBridge AI | AI-powered opportunity copilot for scholarships, internships, hackathons and courses | [View](https://github.com/AaquibShaikh22/PathBridge) |
+| 💰 Expense Tracker | Smart daily expense tracker and budget dashboard (JavaScript) | [View](https://github.com/AaquibShaikh22/Expense-Tracker) |
+| 🌐 Portfolio | My personal portfolio website | [View](https://github.com/AaquibShaikh22/Protfolio) |
 
 ### 💡 Ideas in Progress
 - 🤖 **Project BAYMAX**: personal AI assistant and robotics concept (planning)
