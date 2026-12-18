@@ -81,7 +81,7 @@ View my verified digital credentials on [Credly](https://www.credly.com/users/aa
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6B00&center=true&vCenter=true&width=600&lines=Let's+build+something+amazing+together!;Open+to+internships+%26+hackathons;Ping+me+for+collaborations+%F0%9F%9A%80" />
 </p>
 
-```javascript
+javascript
 const developer = {
   role: "Aspiring Software Engineer",
   education: "BCA (First Year)",
@@ -99,7 +99,7 @@ const developer = {
 
   reply: () => "Usually within 24 hours 🚀",
 };
-```
+
 
 <p align="center">
   <a href="https://github.com/AaquibShaikh22">
