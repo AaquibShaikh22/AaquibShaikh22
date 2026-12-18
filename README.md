@@ -81,25 +81,6 @@ View my verified digital credentials on [Credly](https://www.credly.com/users/aa
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6B00&center=true&vCenter=true&width=600&lines=Let's+build+something+amazing+together!;Open+to+internships+%26+hackathons;Ping+me+for+collaborations+%F0%9F%9A%80" />
 </p>
 
-javascript
-const developer = {
-  role: "Aspiring Software Engineer",
-  education: "BCA (First Year)",
-  currentlyPracticing: ["C", "JavaScript", "Web Development"],
-  openTo: ["Internships", "Hackathons", "Collaborations"],
-
-  contact: {
-    github: "https://github.com/AaquibShaikh22",
-    linkedin: "https://www.linkedin.com/in/aaquibshaikh22/",
-    email: "aaquibshaikh2780@gmail.com",
-    portfolio: "PORTFOLIO_LINK",
-    resume: "RESUME_LINK",
-    credly: "https://www.credly.com/users/aaquibshaikh22",
-  },
-
-  reply: () => "Usually within 24 hours 🚀",
-};
-
 
 <p align="center">
   <a href="https://github.com/AaquibShaikh22">
