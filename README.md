@@ -89,6 +89,35 @@ View my verified digital credentials on [Credly](https://www.credly.com/users/aa
   </a>
 </p>
 
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/AaquibShaikh22">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/aaquibshaikh22/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:aaquibshaikh2780@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="PORTFOLIO_LINK">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="RESUME_LINK">
+    <img src="https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=readthedocs&logoColor=white" />
+  </a>
+  <a href="https://www.credly.com/users/aaquibshaikh22">
+    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>📬 Open to internships, hackathons and collaborations</b><br>
+  💻 Let's Connect, Collaborate & Build Something Amazing!
+</p>
+
+
 <p align="center">
   <b>💻 Let's Connect, Collaborate & Build Something Amazing!</b><br>
   ⭐ Keep Learning | Keep Building | Keep Growing ⭐
