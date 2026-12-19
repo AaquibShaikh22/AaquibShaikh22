@@ -37,9 +37,6 @@ I'm a passionate learner exploring programming and technology. I enjoy solving p
 | 💰 Expense Tracker | Smart daily expense tracker and budget dashboard (JavaScript) | [View](https://github.com/AaquibShaikh22/Expense-Tracker) |
 | 🌐 Portfolio | My personal portfolio website | [View](https://github.com/AaquibShaikh22/Protfolio) |
 
-### 💡 Ideas in Progress
-- 🤖 **Project BAYMAX**: personal AI assistant and robotics concept (planning)
-
 ---
 
 ## 🌱 Currently Learning
