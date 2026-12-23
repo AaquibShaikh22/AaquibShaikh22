@@ -10,7 +10,7 @@ I'm a passionate learner exploring programming and technology. I enjoy solving p
 - 🎓 Pursuing Bachelor of Computer Applications (BCA)
 - 💻 Practicing C Programming and building web projects 
 - 🧠 Interested in Software Engineering and Artificial Intelligence
-- 🎯 Working towards becoming a skilled Software Engineer
+- 🎯 Working towards becoming a skilled Software Engineer 
 
 ---
 
