@@ -1,6 +1,6 @@
 <h1 align="center">👨‍💻 Hi, I'm Aaquib Shaikh!</h1>
 
-<p align="center">
+<p align="center"> 
   <b>Aspiring Software Engineer | FY BCA Student</b><br>
   <i>Dream Big. Code Bigger. Build the Future.</i>
 </p>
